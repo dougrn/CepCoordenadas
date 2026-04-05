@@ -145,6 +145,33 @@ Exemplo no PowerShell:
 Invoke-WebRequest -Uri "http://127.0.0.1:8000/index.php?cep=89296776&numero=1501" -UseBasicParsing | Select-Object -ExpandProperty Content
 ```
 
+## Estrutura Basica do GitHub
+
+Este repositorio agora inclui uma estrutura padrao para colaboracao:
+
+- `.github/workflows/ci.yml` para validacao de sintaxe PHP em push e pull request.
+- `.github/pull_request_template.md` para padronizar PRs.
+- `.github/ISSUE_TEMPLATE/bug_report.md` para abertura de bugs.
+- `.github/ISSUE_TEMPLATE/feature_request.md` para sugestoes de melhorias.
+- `CONTRIBUTING.md` com guia de contribuicao.
+- `.gitignore` com padroes basicos para projeto PHP.
+
+## Exemplos em Varias Linguagens
+
+Pasta `examples/` com chamadas de consumo da API:
+
+- `curl.sh`
+- `python_example.py`
+- `javascript_example.mjs`
+- `php_example.php`
+- `csharp_example.cs`
+- `java_example.java`
+- `go_example.go`
+
+Observacao:
+- Todos os exemplos usam a URL local `http://127.0.0.1:8000/index.php`.
+- Inicie o servidor PHP antes de executar os exemplos.
+
 ## Codigos HTTP
 - `200` -> sucesso.
 - `400` -> entrada invalida (ex: CEP mal formatado).
@@ -159,6 +186,23 @@ Invoke-WebRequest -Uri "http://127.0.0.1:8000/index.php?cep=89296776&numero=1501
 
 ```txt
 .
+├── .github/
+│   ├── ISSUE_TEMPLATE/
+│   │   ├── bug_report.md
+│   │   └── feature_request.md
+│   ├── workflows/
+│   │   └── ci.yml
+│   └── pull_request_template.md
+├── examples/
+│   ├── curl.sh
+│   ├── python_example.py
+│   ├── javascript_example.mjs
+│   ├── php_example.php
+│   ├── csharp_example.cs
+│   ├── java_example.java
+│   └── go_example.go
+├── .gitignore
+├── CONTRIBUTING.md
 ├── index.php
 └── README.md
 ```

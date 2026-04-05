@@ -1,0 +1,23 @@
+# OS
+.DS_Store
+Thumbs.db
+
+# Editor
+.vscode/
+.idea/
+*.swp
+
+# Logs
+*.log
+
+# Environment
+.env
+.env.*
+
+# Temporary
+*.tmp
+*.bak
+
+# PHP
+/vendor/
+composer.lock
